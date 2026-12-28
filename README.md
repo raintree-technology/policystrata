@@ -10,7 +10,7 @@ and result-release gates can each pass alone while disagreeing as a system.
 
 [Python package](https://pypi.org/project/policystrata/) ·
 [Node package](https://www.npmjs.com/package/policystrata) ·
-[Documentation](docs/) ·
+[Documentation](https://github.com/raintree-technology/policystrata/tree/main/docs) ·
 [Paper and narrated overview](https://raintree.technology/writing/policystrata)
 
 The PolicyStrata paper was accepted for an IEEE ISSRE 2026 Industry Track talk and
@@ -46,7 +46,7 @@ flowchart LR
 PolicyStrata reports the first transition that broke its declared responsibility,
 while preserving evidence that a later layer contained the failure.
 
-For a checked failure-and-fix example, follow the [tenant regression exercise](examples/tenant_regression/README.md).
+For a checked failure-and-fix example, follow the [tenant regression exercise](https://github.com/raintree-technology/policystrata/blob/main/examples/tenant_regression/README.md).
 
 ## Why use PolicyStrata
 
@@ -97,8 +97,8 @@ cases. This is an internal fault-model consistency result, not production recall
 
 The result shows reproducible coverage of declared mutations and localization of the
 first failed handoff. It does not show recall on unknown field failures or independent
-deployment effectiveness. Read the [evidence snapshot](docs/evidence.md),
-[failure taxonomy](docs/failure-taxonomy.md), and
+deployment effectiveness. Read the [evidence snapshot](https://github.com/raintree-technology/policystrata/blob/main/docs/evidence.md),
+[failure taxonomy](https://github.com/raintree-technology/policystrata/blob/main/docs/failure-taxonomy.md), and
 [paper](https://raintree.technology/writing/policystrata/PolicyStrata.pdf) before using
 the result in a public claim.
 
@@ -117,13 +117,13 @@ default and rejects common sensitive-data and secret patterns before sending met
 
 ## Documentation
 
-- [Scanner](docs/scanner.md) — Configuration, traces, findings, and gates.
-- [Testing an AI data assistant](docs/testing-ai-data-assistant.md) — First adoption workflow.
-- [Runtime controls](docs/runtime-controls.md) — In-process decisions and rollout modes.
-- [Trace contract](docs/trace-contract.md) — Schema and redaction.
-- [Distribution](docs/distribution.md) — Packages and compatibility.
-- [Brownfield studies](docs/brownfield-results.md) — Scope, provenance, and findings.
-- [Paper build](docs/paper-build.md) — Editable paper source and reproduction.
+- [Scanner](https://github.com/raintree-technology/policystrata/blob/main/docs/scanner.md) — Configuration, traces, findings, and gates.
+- [Testing an AI data assistant](https://github.com/raintree-technology/policystrata/blob/main/docs/testing-ai-data-assistant.md) — First adoption workflow.
+- [Runtime controls](https://github.com/raintree-technology/policystrata/blob/main/docs/runtime-controls.md) — In-process decisions and rollout modes.
+- [Trace contract](https://github.com/raintree-technology/policystrata/blob/main/docs/trace-contract.md) — Schema and redaction.
+- [Distribution](https://github.com/raintree-technology/policystrata/blob/main/docs/distribution.md) — Packages and compatibility.
+- [Brownfield studies](https://github.com/raintree-technology/policystrata/blob/main/docs/brownfield-results.md) — Scope, provenance, and findings.
+- [Paper build](https://github.com/raintree-technology/policystrata/blob/main/docs/paper-build.md) — Editable paper source and reproduction.
 
 ## Raintree open-source system
 
@@ -133,10 +133,10 @@ PolicyStrata owns cross-layer policy regression testing. It can be used independ
 [Trellis](https://github.com/raintree-technology/trellis) enforces shared code policy,
 and [Raintree Standards](https://github.com/raintree-technology/raintree.standards)
 defines governed requirements. See the
-[Raintree open-source portfolio](https://raintree.technology/portfolio#open-source).
+[Raintree open-source portfolio](https://raintree.technology/tools).
 
 ## Project policies
 
-[Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) ·
-[Security](SECURITY.md) · [Changelog](CHANGELOG.md) ·
-[Source repository](https://github.com/raintree-technology/policystrata) · [MIT License](LICENSE)
+[Contributing](https://github.com/raintree-technology/policystrata/blob/main/CONTRIBUTING.md) · [Code of Conduct](https://github.com/raintree-technology/policystrata/blob/main/CODE_OF_CONDUCT.md) ·
+[Security](https://github.com/raintree-technology/policystrata/blob/main/SECURITY.md) · [Changelog](https://github.com/raintree-technology/policystrata/blob/main/CHANGELOG.md) ·
+[Source repository](https://github.com/raintree-technology/policystrata) · [MIT License](https://github.com/raintree-technology/policystrata/blob/main/LICENSE)
